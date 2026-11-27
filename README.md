@@ -1,6 +1,6 @@
 # Rain on the Window
 
-![screenshot](screenshots/effect.png)
+![screenshot](https://raw.githubusercontent.com/dudedagger42/solidcraft-rain/v4.0.1/screenshots/effect.png)
 
 Rain running down a frosted window over a city at night, behind the model. Drops land on the
 glass, merge, grow heavy and run down, leaving wiped trails in the fog and small beads behind.
@@ -13,7 +13,7 @@ plugin (shader only, no code).
 Needs SolidCraft 0.49.1 or newer.
 
 1. Open Preferences > Plugins > Install plugin...
-2. Pick `rain-4.0.0.zip`.
+2. Pick `rain-4.0.1.zip`.
 3. On the "Rain on the Window" card, tick "Background effect: Rain on the window".
 
 ## Settings

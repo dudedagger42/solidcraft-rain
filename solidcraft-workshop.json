@@ -3,7 +3,7 @@
   "id": "rain",
   "name": "Rain on the Window",
   "kind": "plugin",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "licence": "MIT",
   "min_app_version": "0.49.1",
   "summary": "Rain running down a frosted window over a city at night, behind the model, with a rain-amount slider.",
@@ -18,7 +18,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "rain-4.0.0.zip",
+      "asset": "rain-4.0.1.zip",
       "role": "package"
     },
     {
