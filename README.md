@@ -13,7 +13,7 @@ plugin (shader only, no code).
 Needs SolidCraft 0.49.1 or newer.
 
 1. Open Preferences > Plugins > Install plugin...
-2. Pick `rain-4.0.1.zip`.
+2. Pick `rain-4.0.2.zip`.
 3. On the "Rain on the Window" card, tick "Background effect: Rain on the window".
 
 ## Settings
