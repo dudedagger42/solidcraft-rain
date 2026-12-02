@@ -1,8 +1,8 @@
 {
   "id": "rain",
   "name": "Rain on the Window",
-  "version": "4.0.2",
-  "description": "Rain running down a frosted window over a city at night, behind the model. Drops land, merge, grow heavy and run; set how hard it rains on this card.",
+  "version": "4.1.0",
+  "description": "Rain running down a frosted window over a city at night, behind the model. Drops land, merge, grow heavy and run. Set the rain, fog and brightness on this card, or choose your own photo.",
   "updates": {
     "github": "dudedagger42/solidcraft-rain"
   },
@@ -23,7 +23,8 @@
       "textures": [
         {
           "name": "city",
-          "file": "rain-city.jpg"
+          "file": "rain-city.jpg",
+          "choose": "Photo"
         }
       ],
       "settings": [
@@ -40,6 +41,13 @@
           "min": 0,
           "max": 100,
           "default": 100
+        },
+        {
+          "id": "fog",
+          "name": "Fog (%)",
+          "min": 0,
+          "max": 100,
+          "default": 70
         }
       ]
     }

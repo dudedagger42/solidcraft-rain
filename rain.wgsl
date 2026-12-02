@@ -285,13 +285,16 @@ fn background(px: ScPixel) -> vec4<f32> {
     // Each drop is a lens: it shows the city upside down and small, and nearly sharp.
     let see = uv - bend * vec2<f32>(0.2 / aspect(), 0.2);
     let clear = max(trail * 0.72, drop);
-    let lod = mix(5.6, 0.6, clear);
-    let spread = mix(0.024, 0.0008, clear);
+    // The Fog slider: 1 is the 4.0 look, 0 is clear glass with only the drops on it.
+    let fogginess = clamp(sc.settings.z / 100.0, 0.0, 1.0);
+    let lod = mix(mix(0.6, 5.6, fogginess), 0.6, clear);
+    let spread = mix(mix(0.0008, 0.024, fogginess), 0.0008, clear);
     let grain = hash2(floor(px.position));
     var c3 = frosted(see, lod, spread, grain);
     // The fog on the glass, gone where the water has wiped it.
     let fog = vec3<f32>(0.2, 0.22, 0.28) + c3 * 0.3;
-    c3 = mix(c3 * 0.85 + fog * 0.62, c3 * 1.04 + vec3<f32>(0.05, 0.055, 0.07), clear);
+    let wiped = c3 * 1.04 + vec3<f32>(0.05, 0.055, 0.07);
+    c3 = mix(mix(wiped, c3 * 0.85 + fog * 0.62, fogginess), wiped, clear);
     let len = length(bend);
     c3 += c3 * 0.35 * drop + vec3<f32>(0.035, 0.04, 0.05) * drop;
     let rim = smoothstep(0.55, 1.0, len) * drop;
